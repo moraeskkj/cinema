@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cadastro de Salas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Cadastro de Salas</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cadastro-filmes.html">Cadastro de Filmes</a>
+      <a href="cadastro-salas.html">Cadastro de Salas</a>
+      <a href="cadastro-sessoes.html">Cadastro de Sessões</a>
+      <a href="venda-ingressos.html">Venda de Ingressos</a>
+      <a href="sessoes.html">Listagem de Sessões</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="formSala">
+      <label>Nome da Sala: <input required name="nome" /></label>
+      <label>Capacidade: <input type="number" name="capacidade" min="1" /></label>
+      <label>Tipo:
+        <select name="tipo">
+          <option>2D</option>
+          <option>3D</option>
+          <option>IMAX</option>
+        </select>
+      </label>
+      <button type="submit">Salvar Sala</button>
+    </form>
+
+    <section>
+      <h3>Salas cadastradas</h3>
+      <ul id="listaSalas"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

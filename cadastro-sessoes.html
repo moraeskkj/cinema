@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cadastro de Sessões</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Cadastro de Sessões</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cadastro-filmes.html">Cadastro de Filmes</a>
+      <a href="cadastro-salas.html">Cadastro de Salas</a>
+      <a href="cadastro-sessoes.html">Cadastro de Sessões</a>
+      <a href="venda-ingressos.html">Venda de Ingressos</a>
+      <a href="sessoes.html">Listagem de Sessões</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="formSessao">
+      <label>Filme:
+        <select name="filme" id="selectFilme"></select>
+      </label>
+      <label>Sala:
+        <select name="sala" id="selectSala"></select>
+      </label>
+      <label>Data e Hora: <input type="datetime-local" name="datetime" /></label>
+      <label>Preço: <input type="number" name="preco" step="0.01" /></label>
+      <label>Idioma:
+        <select name="idioma">
+          <option>Dublado</option>
+          <option>Legendado</option>
+        </select>
+      </label>
+      <label>Formato:
+        <select name="formato">
+          <option>2D</option>
+          <option>3D</option>
+        </select>
+      </label>
+      <button type="submit">Salvar Sessão</button>
+    </form>
+
+    <section>
+      <h3>Sessões cadastradas</h3>
+      <ul id="listaSessoes"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Venda de Ingressos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Venda de Ingressos</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cadastro-filmes.html">Cadastro de Filmes</a>
+      <a href="cadastro-salas.html">Cadastro de Salas</a>
+      <a href="cadastro-sessoes.html">Cadastro de Sessões</a>
+      <a href="venda-ingressos.html">Venda de Ingressos</a>
+      <a href="sessoes.html">Listagem de Sessões</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="formVenda">
+      <label>Sessão:
+        <select id="selectSessaoVenda" name="sessao"></select>
+      </label>
+      <label>Nome do Cliente: <input required name="cliente" /></label>
+      <label>CPF: <input name="cpf" /></label>
+      <label>Assento (ex: A10): <input name="assento" /></label>
+      <label>Tipo de Pagamento:
+        <select name="pagamento">
+          <option>Cartão</option>
+          <option>Pix</option>
+          <option>Dinheiro</option>
+        </select>
+      </label>
+      <button type="submit">Confirmar Venda</button>
+    </form>
+
+    <section>
+      <h3>Ingressos vendidos</h3>
+      <ul id="listaIngressos"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
